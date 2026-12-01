@@ -1,9 +1,5 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=900&height=95&lines=Laya+%E2%80%94+System+1+Decision+Model;Sub-35ms+Non-Autoregressive+Text+Classification;Instant+Ticket+Routing+%E2%80%A2+Calibrated+Confidence" alt="Typing SVG" /></a>
-
-<br/>
 
 <!-- Animated Wave Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d9ff&height=220&section=header&text=Laya%20%E2%80%94%20System%201%20Model&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Non-Autoregressive%20Decision%20Engine%20%7C%20~33ms%20Latency%20%E2%80%A2%20Zero%20Hallucinations&descSize=16&descAlignY=55&descColor=58a6ff" width="100%"/>
